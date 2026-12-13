@@ -1,0 +1,16 @@
+{
+  "name": "graphql-grpc-showcase",
+  "private": true,
+  "type": "module",
+  "workspaces": ["services/*", "apps/*"],
+  "scripts": {
+    "dev": "concurrently -n books,gateway,web \"npm run dev -w services/books\" \"npm run dev -w services/gateway\" \"npm run dev -w apps/web\"",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

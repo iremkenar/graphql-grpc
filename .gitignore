@@ -1,0 +1,10 @@
+.factory/.env
+.factory/local/
+.factory-worktrees/
+node_modules/
+dist/
+@mf-types/
+.env
+.env.*
+.factory/
+CLAUDE.md
